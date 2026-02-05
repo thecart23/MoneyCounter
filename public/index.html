@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salvadanaio Smart 💸 - I Miei Obiettivi</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <h1>💰 Salvadanaio Smart</h1>
+      <div class="jar-selector-section" id="jar-selector">
+        <!-- Rendered by JS: list of jars -->
+        <button onclick="createNewJar()" class="btn-add-jar">+ Nuovo 🤑</button>
+      </div>
+    </header>
+
+    <main class="main-layout" id="main-content">
+      <!-- Left: Selection Info & Goal -->
+      <div class="left-pane">
+        <section class="jar-info-card card">
+          <img id="jar-img" src="" alt="Salvadanaio" class="jar-image" style="display: none;">
+
+          <div class="jar-header-main">
+            <h2 id="current-jar-name">Miei Risparmi</h2>
+            <button onclick="renameJar()" class="btn-small">✏️</button>
+          </div>
+
+          <div class="total-display">
+            <p>Bilancio Attuale</p>
+            <h2 id="total">€ 0.00</h2>
+          </div>
+
+          <div class="progress-wrapper">
+            <div class="progress-info">
+              <span id="goal-progress">0%</span>
+              <span id="goal-text">Obiettivo: € 0.00</span>
+            </div>
+            <div class="progress-bar">
+              <div id="progress-fill" style="width: 0%"></div>
+            </div>
+            <div style="margin-top: 15px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
+              <button onclick="changeGoal()" class="btn-small">🎯 Modifica Obiettivo</button>
+              <button onclick="changeJarImage()" class="btn-small">🖼️ Cambia Immagine</button>
+              <button onclick="resetCounter()" class="btn-small btn-subtract">🔄 Svuota</button>
+              <button onclick="deleteCurrentJar()" class="btn-small btn-delete-jar">🗑️ Elimina</button>
+            </div>
+          </div>
+        </section>
+
+
+        <section class="counts-section card" style="margin-top: 20px;">
+          <h3>🪙 Dettaglio Monete</h3>
+          <div id="counts-grid" class="counts-grid">
+            <p class="empty-msg">Nessuna moneta salvata ancora...</p>
+          </div>
+        </section>
+      </div>
+
+      <!-- Right: Controls -->
+      <div class="right-pane">
+        <div class="coin-group card">
+          <h3>💸 Aggiungi Denaro</h3>
+          <div class="btn-grid">
+            <button onclick="addCoin(0.01)" class="btn btn-add"><i>0.01€</i>➕</button>
+            <button onclick="addCoin(0.05)" class="btn btn-add"><i>0.05€</i>➕</button>
+            <button onclick="addCoin(0.10)" class="btn btn-add"><i>0.10€</i>➕</button>
+            <button onclick="addCoin(0.20)" class="btn btn-add"><i>0.20€</i>➕</button>
+            <button onclick="addCoin(0.50)" class="btn btn-add"><i>0.50€</i>➕</button>
+            <button onclick="addCoin(1.00)" class="btn btn-add"><i>1.00€</i>➕</button>
+            <button onclick="addCoin(2.00)" class="btn btn-add"><i>2.00€</i>➕</button>
+            <button onclick="addCoin(5.00)" class="btn btn-add"><i>5.00€</i>➕</button>
+            <button onclick="addCoin(10.00)" class="btn btn-add"><i>10.00€</i>➕</button>
+            <button onclick="addCoin(20.00)" class="btn btn-add"><i>20.00€</i>➕</button>
+            <button onclick="addCoin(50.00)" class="btn btn-add"><i>50.00€</i>➕</button>
+          </div>
+        </div>
+
+        <div class="coin-group card" style="margin-top: 20px;">
+          <h3>💸 Preleva Denaro</h3>
+          <div class="btn-grid">
+            <button onclick="subtractCoin(0.01)" class="btn btn-subtract"><i>0.01€</i>➖</button>
+            <button onclick="subtractCoin(0.05)" class="btn btn-subtract"><i>0.05€</i>➖</button>
+            <button onclick="subtractCoin(0.10)" class="btn btn-subtract"><i>0.10€</i>➖</button>
+            <button onclick="subtractCoin(0.20)" class="btn btn-subtract"><i>0.20€</i>➖</button>
+            <button onclick="subtractCoin(0.50)" class="btn btn-subtract"><i>0.50€</i>➖</button>
+            <button onclick="subtractCoin(1.00)" class="btn btn-subtract"><i>1.00€</i>➖</button>
+            <button onclick="subtractCoin(2.00)" class="btn btn-subtract"><i>2.00€</i>➖</button>
+            <button onclick="subtractCoin(5.00)" class="btn btn-subtract"><i>5.00€</i>➖</button>
+            <button onclick="subtractCoin(10.00)" class="btn btn-subtract"><i>10.00€</i>➖</button>
+            <button onclick="subtractCoin(20.00)" class="btn btn-subtract"><i>20.00€</i>➖</button>
+            <button onclick="subtractCoin(50.00)" class="btn btn-subtract"><i>50.00€</i>➖</button>
+          </div>
+        </div>
+
+        <button onclick="resetCounter()" class="btn btn-reset">🔄 Svuota Salvadanaio</button>
+      </div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>

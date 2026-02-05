@@ -1,0 +1,12 @@
+{
+  "name": "contatore-monete",
+  "version": "1.0.0",
+  "description": "MVP contatore di monete con persistenza locale",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

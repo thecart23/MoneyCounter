@@ -1,0 +1,41 @@
+# Dipendenze
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dati locali (contiene i tuoi salvadanai personali)
+data.json
+
+# File di sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE e Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# Log
+logs/
+*.log
+
+# File temporanei
+tmp/
+temp/
+*.tmp
+
+# Variabili d'ambiente (se ne aggiungi in futuro)
+.env
+.env.local
+.env.*.local
+
+# Build e distribuzione
+dist/
+build/
